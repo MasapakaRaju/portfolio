@@ -43,7 +43,7 @@ A full-stack developer portfolio with a **Spring Boot REST API** backend, **Reac
 - **Dynamic portfolio** — Personal info, skills, experience, and projects served from a REST API and rendered as a responsive SPA
 - **Contact form with Slack notifications** — Validated form submissions trigger real-time Slack Block Kit messages with full contact details
 - **Country code selector** — 29 countries with default India (+91), combined on submit as `+CODE NUMBER`
-- **Client-side caching** — Portfolio data cached in localStorage; stale-while-revalidate pattern loads instantly then refreshes silently
+- **Fast first load** — The frontend build includes a portfolio data snapshot, so opening the site on a new device does not need to wake the backend. A browser refresh silently fetches the latest data from the API and keeps the snapshot visible while it loads.
 - **Retry with backoff** — Frontend retries failed API calls up to 6 times with exponential backoff (3s×attempt, ~63s total to survive Render cold starts)
 - **Scroll progress indicator** — Visual progress bar at the top of the page
 - **Responsive design** — Mobile-first layout with hamburger nav, smooth scroll navigation
@@ -265,7 +265,11 @@ npm test
 
 ## CI/CD Pipeline
 
-The GitHub Actions workflow (`ci-cd-pipeline.yml`) runs on every push/PR to `master`, `main`, or `develop`:
+The GitHub Actions workflow (`ci-cd-pipeline.yml`) runs on pushes and pull requests to `master`, `main`, or `develop`. It detects changed folders before running app-specific checks:
+
+- Changes under `frontend/` run frontend validation and publish GitHub Pages on pushes to `master`.
+- Changes under `backend/` run backend validation, build and publish the backend image, then deploy it to Render.
+- A push that changes both folders runs both paths. A workflow dispatch can manually deploy the backend.
 
 ```
 frontend-validate ──┐

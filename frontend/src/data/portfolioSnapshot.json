@@ -1,0 +1,383 @@
+{
+  "personalInfo": {
+    "id": 60,
+    "name": "Masapaka Raju",
+    "title": "Software Engineer",
+    "tagline": "Building high-throughput backend systems with Java, Spring Boot, event-driven design, and AI-assisted engineering workflows.",
+    "location": "Hyderabad, Telangana, India",
+    "email": "masapakaraju28@gmail.com",
+    "phone": "+91-9515281863",
+    "githubUrl": "https://github.com/MasapakaRaju",
+    "linkedinUrl": "https://linkedin.com/in/raju-m-588343250/",
+    "leetcodeUrl": "https://leetcode.com/u/rajumasapaka/",
+    "resumeUrl": "#",
+    "about": "Software Engineer with 1+ year of experience designing and building scalable, distributed backend systems using\nJava and Spring Boot, with a focus on enterprise-grade trust, security remediation (SOC2), and planet-scale reliability.\nStrong computer science fundamentals in algorithms, data structures, and system design. Experienced in cloud-native\ndeployments, CI/CD pipelines, and collaborating with cross-functional teams to deliver end-to-end production solutions. AInative engineer who actively uses agentic tools (Claude Code, GitHub Copilot) as a core part of the development workflow —\ntreating AI as a high-trust collaborator to rapidly test ideas and accelerate impact. Experimental mindset with a passion for\nbuilding platforms that power data at scale."
+  },
+  "skills": [
+    {
+      "id": 2798,
+      "name": "ChatGPT",
+      "category": "AI-Assisted Development",
+      "proficiency": 88
+    },
+    {
+      "id": 2797,
+      "name": "Claude Code",
+      "category": "AI-Assisted Development",
+      "proficiency": 88
+    },
+    {
+      "id": 2800,
+      "name": "AI Code Review",
+      "category": "AI-Assisted Development",
+      "proficiency": 84
+    },
+    {
+      "id": 2799,
+      "name": "GitHub Copilot",
+      "category": "AI-Assisted Development",
+      "proficiency": 86
+    },
+    {
+      "id": 2778,
+      "name": "Spring Boot",
+      "category": "Backend Development",
+      "proficiency": 90
+    },
+    {
+      "id": 2779,
+      "name": "REST APIs",
+      "category": "Backend Development",
+      "proficiency": 90
+    },
+    {
+      "id": 2780,
+      "name": "Microservices",
+      "category": "Backend Development",
+      "proficiency": 85
+    },
+    {
+      "id": 2781,
+      "name": "Spring Data JPA",
+      "category": "Backend Development",
+      "proficiency": 84
+    },
+    {
+      "id": 2782,
+      "name": "Hibernate",
+      "category": "Backend Development",
+      "proficiency": 82
+    },
+    {
+      "id": 2783,
+      "name": "JWT Authentication",
+      "category": "Backend Development",
+      "proficiency": 82
+    },
+    {
+      "id": 2790,
+      "name": "CI/CD",
+      "category": "Cloud & DevOps",
+      "proficiency": 82
+    },
+    {
+      "id": 2821,
+      "name": "GCP",
+      "category": "Cloud & DevOps",
+      "proficiency": 80
+    },
+    {
+      "id": 2793,
+      "name": "Kubernetes",
+      "category": "Cloud & DevOps",
+      "proficiency": 76
+    },
+    {
+      "id": 2792,
+      "name": "Render",
+      "category": "Cloud & DevOps",
+      "proficiency": 78
+    },
+    {
+      "id": 2788,
+      "name": "Docker",
+      "category": "Cloud & DevOps",
+      "proficiency": 84
+    },
+    {
+      "id": 2789,
+      "name": "GitHub Actions",
+      "category": "Cloud & DevOps",
+      "proficiency": 82
+    },
+    {
+      "id": 2791,
+      "name": "GitHub Container Registry",
+      "category": "Cloud & DevOps",
+      "proficiency": 80
+    },
+    {
+      "id": 2815,
+      "name": "Exception Handling",
+      "category": "Core Concepts",
+      "proficiency": 86
+    },
+    {
+      "id": 2807,
+      "name": "Object-Oriented Programming",
+      "category": "Core Concepts",
+      "proficiency": 92
+    },
+    {
+      "id": 2808,
+      "name": "Data Structures",
+      "category": "Core Concepts",
+      "proficiency": 86
+    },
+    {
+      "id": 2809,
+      "name": "Algorithms",
+      "category": "Core Concepts",
+      "proficiency": 84
+    },
+    {
+      "id": 2810,
+      "name": "DBMS",
+      "category": "Core Concepts",
+      "proficiency": 84
+    },
+    {
+      "id": 2811,
+      "name": "Operating Systems",
+      "category": "Core Concepts",
+      "proficiency": 80
+    },
+    {
+      "id": 2812,
+      "name": "Computer Networks",
+      "category": "Core Concepts",
+      "proficiency": 80
+    },
+    {
+      "id": 2813,
+      "name": "Design Patterns",
+      "category": "Core Concepts",
+      "proficiency": 82
+    },
+    {
+      "id": 2814,
+      "name": "SOLID Principles",
+      "category": "Core Concepts",
+      "proficiency": 84
+    },
+    {
+      "id": 2816,
+      "name": "Collections Framework",
+      "category": "Core Concepts",
+      "proficiency": 90
+    },
+    {
+      "id": 2817,
+      "name": "Concurrency",
+      "category": "Core Concepts",
+      "proficiency": 82
+    },
+    {
+      "id": 2818,
+      "name": "Memory Management",
+      "category": "Core Concepts",
+      "proficiency": 76
+    },
+    {
+      "id": 2819,
+      "name": "MVC Architecture",
+      "category": "Core Concepts",
+      "proficiency": 84
+    },
+    {
+      "id": 2820,
+      "name": "API Design",
+      "category": "Core Concepts",
+      "proficiency": 86
+    },
+    {
+      "id": 2784,
+      "name": "PostgreSQL",
+      "category": "Databases",
+      "proficiency": 86
+    },
+    {
+      "id": 2787,
+      "name": "Redis",
+      "category": "Databases",
+      "proficiency": 70
+    },
+    {
+      "id": 2786,
+      "name": "SQL Query Optimization",
+      "category": "Databases",
+      "proficiency": 84
+    },
+    {
+      "id": 2785,
+      "name": "MySQL",
+      "category": "Databases",
+      "proficiency": 86
+    },
+    {
+      "id": 2795,
+      "name": "Multithreading",
+      "category": "Distributed Systems",
+      "proficiency": 84
+    },
+    {
+      "id": 2794,
+      "name": "Apache Kafka",
+      "category": "Distributed Systems",
+      "proficiency": 72
+    },
+    {
+      "id": 2796,
+      "name": "Concurrent Programming",
+      "category": "Distributed Systems",
+      "proficiency": 82
+    },
+    {
+      "id": 2775,
+      "name": "SQL",
+      "category": "Languages",
+      "proficiency": 88
+    },
+    {
+      "id": 2776,
+      "name": "Python",
+      "category": "Languages",
+      "proficiency": 75
+    },
+    {
+      "id": 2777,
+      "name": "JavaScript",
+      "category": "Languages",
+      "proficiency": 72
+    },
+    {
+      "id": 2774,
+      "name": "Java",
+      "category": "Languages",
+      "proficiency": 92
+    },
+    {
+      "id": 2804,
+      "name": "Git",
+      "category": "Testing & Tools",
+      "proficiency": 88
+    },
+    {
+      "id": 2806,
+      "name": "IntelliJ IDEA",
+      "category": "Testing & Tools",
+      "proficiency": 90
+    },
+    {
+      "id": 2801,
+      "name": "JUnit 5",
+      "category": "Testing & Tools",
+      "proficiency": 82
+    },
+    {
+      "id": 2802,
+      "name": "Mockito",
+      "category": "Testing & Tools",
+      "proficiency": 80
+    },
+    {
+      "id": 2803,
+      "name": "Postman",
+      "category": "Testing & Tools",
+      "proficiency": 84
+    },
+    {
+      "id": 2805,
+      "name": "Maven",
+      "category": "Testing & Tools",
+      "proficiency": 86
+    }
+  ],
+  "experiences": [
+    {
+      "id": 119,
+      "company": "OpenText",
+      "role": "Associate Engineer",
+      "location": "Bangalore, India",
+      "startDate": "Aug 2025",
+      "endDate": "Mar 2026",
+      "isCurrent": false,
+      "description": "Owned backend API and microservice delivery across design, coding, testing, deployment, optimization, and production readiness.",
+      "highlights": [
+        "Developed 12+ enterprise-grade microservices using Java 17 and Spring Boot, ensuring high availability and reliability for distributed data management platforms.",
+        "Implemented AI-native engineering workflows using GitHub Copilot and Claude to automate unit test generation and refactor legacy code, increasing sprint velocity by 25%.",
+        "Optimized P99 API response latency by 35% through SQL query refactoring and Redis caching, handling highconcurrency workloads in production environments.",
+        "Spearheaded security remediation for 15+ critical vulnerabilities identified via Black Duck, ensuring 100% compliance with SOC2 and enterprise security standards.",
+        "Orchestrated containerized deployments via Docker and Kubernetes, maintaining CI/CD pipeline health and reducing deployment preparation time by 30%.",
+        "Leveraged Claude Code and GitHub Copilot as core AI-native development tools — rapidly experimenting with agentic workflows to deliver results faster and more effectively."
+      ],
+      "displayOrder": 1
+    },
+    {
+      "id": 120,
+      "company": "OpenText",
+      "role": "Engineering Intern",
+      "location": "Bangalore, India",
+      "startDate": "Mar 2025",
+      "endDate": "Aug 2025",
+      "isCurrent": false,
+      "description": "Automated internal workflows and improved UI testing reliability for engineering teams.",
+      "highlights": [
+        "Automated 10+ internal operational workflows by developing Java-based automation scripts, reducing manual\nengineering effort by 15+ hours per week.\nEngineered an automated UI testing suite using Playwright, increasing regression test coverage by 40% and reducing\nexecution time by 30%."
+      ],
+      "displayOrder": 2
+    }
+  ],
+  "projects": [
+    {
+      "id": 237,
+      "name": "Portfolio",
+      "description": "Full-stack portfolio platform powered by a Spring Boot REST API, React + TypeScript frontend, PostgreSQL persistence, Docker builds Image and containerize in GHCR, Render backend deployment, and Github pages for  frontend delivery.",
+      "techStack": "Spring Boot,React,TypeScript,PostgreSQL,Docker,Render,Github Pages",
+      "githubUrl": "https://github.com/MasapakaRaju/portfolio",
+      "demoUrl": "https://masapakaraju.github.io/portfolio/",
+      "isFeatured": true,
+      "displayOrder": 1
+    },
+    {
+      "id": 238,
+      "name": "REST API Filtering Engine",
+      "description": "Designed a dynamic filtering and pagination backend service for 10K+ structured records, focused on scalable request handling, optimized SQL queries, and high-throughput API performance.",
+      "techStack": "Spring Boot,Java,REST APIs,SQL Optimization,Pagination,Backend Performance",
+      "githubUrl": "https://github.com/MasapakaRaju",
+      "demoUrl": "#",
+      "isFeatured": true,
+      "displayOrder": 2
+    },
+    {
+      "id": 239,
+      "name": "Task Management Web Application",
+      "description": "Built a full-stack task management platform with authentication, CRUD operations, and RESTful API integration designed for 50+ simulated users.",
+      "techStack": "MongoDB,Express,React,Node.js,REST APIs,Authentication,CRUD",
+      "githubUrl": "https://github.com/MasapakaRaju",
+      "demoUrl": "#",
+      "isFeatured": true,
+      "displayOrder": 3
+    },
+    {
+      "id": 240,
+      "name": "Flappy Bird Game Development",
+      "description": "Built an interactive desktop game using Java AWT and Swing, applying event-driven architecture, real-time processing, collision logic, and responsive keyboard controls.",
+      "techStack": "Java,AWT,Swing,Event-Driven Architecture,Real-Time Processing",
+      "githubUrl": "https://github.com/MasapakaRaju",
+      "demoUrl": "#",
+      "isFeatured": false,
+      "displayOrder": 4
+    }
+  ]
+}

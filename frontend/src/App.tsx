@@ -3,9 +3,9 @@ import {
   cachePortfolio,
   fetchPortfolio,
   getCachedPortfolio,
-  PORTFOLIO_CACHE_TTL_MS,
 } from './api/portfolio'
 import type { PortfolioData } from './types'
+import portfolioSnapshot from './data/portfolioSnapshot.json'
 import Navbar from './components/Navbar/Navbar'
 import Hero from './components/Hero/Hero'
 import About from './components/About/About'
@@ -35,8 +35,8 @@ function getBuildResources(documentToCheck: Document, baseUrl: string) {
 }
 
 function PortfolioApp() {
-  const [data, setData] = useState<PortfolioData | null>(null)
-  const [loading, setLoading] = useState(true)
+  const [data, setData] = useState<PortfolioData>(portfolioSnapshot)
+  const [loading, setLoading] = useState(false)
   const [refreshing, setRefreshing] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [retry, setRetry] = useState(0)
@@ -45,19 +45,12 @@ function PortfolioApp() {
     const cached = getCachedPortfolio()
     const forceRefresh = retry > 0 || getNavigationType() === 'reload'
 
-    if (cached) {
-      setData(cached.data)
-      setLoading(false)
-      setError(null)
+    setData(cached?.data ?? portfolioSnapshot)
+    setLoading(false)
+    setError(null)
 
-      const cacheIsFresh = Date.now() - cached.cachedAt < PORTFOLIO_CACHE_TTL_MS
-      if (cacheIsFresh && !forceRefresh) {
-        setRefreshing(false)
-        return
-      }
-
-      setRefreshing(true)
-    }
+    if (!forceRefresh) return
+    setRefreshing(true)
 
     fetchPortfolio()
       .then(freshData => {
@@ -66,9 +59,7 @@ function PortfolioApp() {
         setError(null)
       })
       .catch(() => {
-        if (!cached) {
-          setError('The portfolio service is taking longer than expected to start. Try again in a moment.')
-        }
+        // Keep the last built snapshot visible when the backend is sleeping or unavailable.
       })
       .finally(() => {
         setLoading(false)
@@ -153,7 +144,7 @@ function PortfolioApp() {
   return (
     <>
       <ScrollProgress />
-      {refreshing && <div className="refresh-pill">Refreshing backend data...</div>}
+      {refreshing && <div className="refresh-pill">Refreshing portfolio data...</div>}
       <Navbar name={data.personalInfo.name} />
       <main>
         <Hero personalInfo={data.personalInfo} />

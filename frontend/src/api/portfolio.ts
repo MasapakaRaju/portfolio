@@ -7,7 +7,6 @@ if (!RAW_BASE && import.meta.env.PROD) {
   console.error('[portfolio] VITE_API_URL is not set — API calls will fail in production.');
 }
 const PORTFOLIO_CACHE_KEY = 'portfolio:data';
-export const PORTFOLIO_CACHE_TTL_MS = 5 * 60 * 1000;
 const DEFAULT_RETRIES = 3;
 // Render may need up to a couple of minutes to wake a sleeping service.
 const REQUEST_TIMEOUT_MS = 120000;
