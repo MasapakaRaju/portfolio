@@ -341,9 +341,9 @@
   "projects": [
     {
       "id": 237,
-      "name": "Portfolio",
-      "description": "Full-stack portfolio platform powered by a Spring Boot REST API, React + TypeScript frontend, PostgreSQL persistence, Docker builds Image and containerize in GHCR, Render backend deployment, and Github pages for  frontend delivery.",
-      "techStack": "Spring Boot,React,TypeScript,PostgreSQL,Docker,Render,Github Pages",
+      "name": "Developer Portfolio",
+      "description": "Built a responsive developer portfolio with React and TypeScript, backed by a Spring Boot API and Supabase PostgreSQL. Added an admin dashboard for managing portfolio content, a contact form with Slack notifications, and a CI/CD pipeline that deploys only the app affected by code changes. The frontend serves a bundled portfolio snapshot for fast first visits and fetches current data from the API when visitors refresh.",
+      "techStack": "React,TypeScript,Vite,Java,Spring Boot,PostgreSQL,Supabase,Docker,GitHub Actions,GitHub Pages,Render",
       "githubUrl": "https://github.com/MasapakaRaju/portfolio",
       "demoUrl": "https://masapakaraju.github.io/portfolio/",
       "isFeatured": true,
