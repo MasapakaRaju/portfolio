@@ -176,12 +176,13 @@ public class DataSeeder implements CommandLineRunner {
 
     private void seedProjects() {
         Project p1 = new Project();
-        p1.setName("Portfolio");
+        p1.setName("Developer Portfolio");
         p1.setDescription(
-                "Full-stack portfolio platform powered by a Spring Boot REST API, React + TypeScript frontend, " +
-                        "PostgreSQL persistence, Docker builds Image and containerize in GHCR, Render backend deployment, and Github pages for  frontend delivery."
+                "Built a responsive developer portfolio with React and TypeScript, backed by a Spring Boot API and Supabase PostgreSQL. " +
+                        "Added an admin dashboard for managing portfolio content, a contact form with Slack notifications, and a CI/CD pipeline that deploys only the app affected by code changes. " +
+                        "The frontend serves a bundled portfolio snapshot for fast first visits and fetches current data from the API when visitors refresh."
         );
-        p1.setTechStack("Spring Boot,React,TypeScript,PostgreSQL,Docker,Render,Github Pages");
+        p1.setTechStack("React,TypeScript,Vite,Java,Spring Boot,PostgreSQL,Supabase,Docker,GitHub Actions,GitHub Pages,Render");
         p1.setGithubUrl("https://github.com/MasapakaRaju/portfolio");
         p1.setDemoUrl("https://masapakaraju.github.io/portfolio/");
         p1.setIsFeatured(true);
